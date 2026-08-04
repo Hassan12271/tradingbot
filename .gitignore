@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+data/
+.paper_state.json
+.idea/
+.vscode/
